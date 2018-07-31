@@ -1,4 +1,4 @@
-In order to control the LED lights on logitech devices, you need to place the apropriate DLL library on the same folder of your executable. Logitech's license prohibits re-distribution, so I'm not including the file in this repo. Follow these steps in order to enable Logitech light control:
+In order to control the LED lights on logitech devices, you need to place the apropriate DLL library on the same folder of your executable. I'm no layer but the license says something about no redistribution, so I'm not including the file in this repo. Follow these steps in order to enable Logitech light control:
 
 ### If you are building the solution yourself
 * Be sure to have the latest LGS (Logitech gaming software) installed on your PC
