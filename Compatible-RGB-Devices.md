@@ -6,6 +6,6 @@ This project is still in very early stages of development, as such, very few dev
 	- Arduino Uno R3
 	- Arduino Nano
 	- Arduino Pro mini 328p
-- Logitech Peripherals (tested on)
-	- G502 mouse
-	- G402 mouse
+- Logitech Peripherals (see [this page](https://github.com/Dany-Boy55/OpenRGB/wiki/HowTo:-Logitech-RGB-Peripherals) for details)
+	- G502 mouse (tested)
+	- G402 mouse (tested)
